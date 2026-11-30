@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sharmila Devi L – Software Developer</title>
+<style>
+:root{--bg:#fff;--alt:#eef4ff;--ink:#0b1f3a;--mute:#4a5d78;--blue:#1859d6;--navy:#0a2a66;--line:#d3def2;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--alt:#0f1d36;--ink:#eaf1ff;--mute:#a3b4d1;--blue:#6aa0ff;--navy:#1d4fb8;--line:#223557;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1424;--alt:#0f1d36;--ink:#eaf1ff;--mute:#a3b4d1;--blue:#6aa0ff;--navy:#1d4fb8;--line:#223557;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:20}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.links{display:flex;gap:18px;overflow-x:auto}
+.links a{color:var(--mute);text-decoration:none;font-size:.92rem;white-space:nowrap}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--navy);color:#fff;border:0;padding:12px 22px;border-radius:6px;font:600 .95rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem)}
+.hero p{color:#cfdcf7;max-width:52ch}
+.hero .role{font-size:1.15rem;color:#fff;margin:10px 0 16px}
+.hero .btn{background:#fff;color:var(--navy)}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:#9db9f0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.facts{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:22px}
+.facts dt{font-size:.8rem;color:#9db9f0}.facts dd{margin:0 0 12px;font-weight:600}
+.facts dd:last-child{margin:0}
+section{padding:68px 0}
+section.alt{background:var(--alt)}
+h2{font-size:1.9rem;margin-bottom:8px}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--blue);margin-top:10px;border-radius:2px}
+.sub{color:var(--mute);max-width:62ch;margin:14px 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;padding:20px}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.tag{display:inline-block;font-size:.78rem;border:1px solid var(--line);color:var(--blue);padding:2px 10px;border-radius:99px;margin:10px 6px 0 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+.chips li{background:var(--bg);border:1px solid var(--line);padding:8px 16px;border-radius:6px;font-weight:600;font-size:.95rem}
+.bar{margin:0 0 14px}.bar div{display:flex;justify-content:space-between;font-size:.92rem;font-weight:600}
+.bar span{display:block;height:8px;background:var(--line);border-radius:4px;margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue)}
+.tl{border-left:3px solid var(--line);margin:0;padding:0 0 0 22px;list-style:none}
+.tl li{position:relative;margin-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.tl b{display:block}.tl small{color:var(--mute)}
+form{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:26px;max-width:460px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tabs button{flex:1;padding:10px;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:6px;font:600 .95rem inherit;font-family:inherit;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
+input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.err{color:#d23a3a;font-size:.84rem;min-height:1.2em;margin:3px 0 0}
+.ok{background:var(--alt);border-left:4px solid var(--blue);padding:12px 14px;border-radius:6px;margin-top:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+.contact small{display:block;color:var(--mute);font-weight:400}
+footer{background:var(--navy);color:#cfdcf7;padding:26px 0;text-align:center;font-size:.9rem}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:6px 10px;cursor:pointer}
+@media(max-width:760px){.hero .wrap,.two,.split{grid-template-columns:1fr}.links{display:none}section{padding:52px 0}}
+@media print{header,form,#theme{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home">Sharmila Devi L</a>
+<div class="links"><a href="#about">About</a><a href="#features">Features</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#account">Login</a><a href="#contact">Contact</a></div>
+<button id="theme" aria-label="Toggle light or dark theme">Theme</button>
+</nav></div></header>
+
+<main>
+<div class="hero" id="home"><div class="wrap">
+<div>
+<h1>Sharmila Devi L</h1>
+<p class="role">Aspiring Software Developer · Final-year MCA student</p>
+<p>I build clean, user-friendly web interfaces with a UI/UX design background and a Computer Science foundation. I’m looking for a Software Developer role at an IT company where I can ship real products and keep learning.</p>
+<div class="cta"><a class="btn" href="#contact">Hire me</a><a class="btn ghost" href="#projects">View projects</a><a class="btn ghost" href="#" onclick="window.print();return false">Download résumé</a></div>
+</div>
+<dl class="facts">
+<dt>Currently</dt><dd>MCA, final year</dd>
+<dt>Seeking</dt><dd>Software Developer (full-time)</dd>
+<dt>Languages</dt><dd>Tamil, English</dd>
+<dt>Location</dt><dd>Erode, Tamil Nadu</dd>
+</dl>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<p class="sub">I’m a dedicated, detail-oriented student who enjoys turning ideas into usable web experiences. I have completed a UI &amp; UX design internship, studied emerging technologies such as IoT and Blockchain, and want to contribute my skills to an organization’s growth while continuing to learn.</p>
+<div class="two">
+<div><h3>Objective</h3><p style="color:var(--mute)">To apply my diverse skills and experience to contribute positively to the success of the organization while continuously improving my professional development.</p></div>
+<div><h3>Interests</h3><ul class="chips" style="margin-top:12px"><li>UI &amp; UX design</li><li>HTML</li><li>Drawing &amp; painting</li><li>Music</li><li>Volunteering</li></ul></div>
+</div></div></section>
+
+<section id="features" class="alt"><div class="wrap">
+<h2>What I bring</h2>
+<p class="sub">The strengths a team can expect from day one.</p>
+<div class="grid">
+<div class="card"><h3>Design-minded developer</h3><p>UI &amp; UX internship experience helps me build interfaces people find easy to use.</p></div>
+<div class="card"><h3>Strong communicator</h3><p>Clear, friendly communication with teammates, mentors and stakeholders.</p></div>
+<div class="card"><h3>Team player</h3><p>Co-operative and reliable, comfortable sharing credit and feedback.</p></div>
+<div class="card"><h3>Fast learner</h3><p>Value-added courses in IoT and Blockchain show I pick up new technology quickly.</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>My skills</h2>
+<p class="sub">Technical focus areas and the professional strengths behind them.</p>
+<div class="two">
+<div>
+<h3 style="margin-bottom:14px">Technical</h3>
+<div class="bar"><div><b>HTML</b></div><span><i style="width:85%"></i></span></div>
+<div class="bar"><div><b>UI &amp; UX design</b></div><span><i style="width:80%"></i></span></div>
+<div class="bar"><div><b>Computer science fundamentals</b></div><span><i style="width:75%"></i></span></div>
+<p style="color:var(--mute);font-size:.85rem">Bars show my self-assessed comfort level.</p>
+</div>
+<div>
+<h3 style="margin-bottom:14px">Professional</h3>
+<ul class="chips"><li>Good communication</li><li>Teamwork</li><li>Co-operation</li><li>Creativity</li></ul>
+<h3 style="margin:26px 0 14px">Courses &amp; training</h3>
+<ul class="chips"><li>Internet of Things (IoT)</li><li>Blockchain technology</li><li>UI &amp; UX design internship</li></ul>
+</div></div></div></section>
+
+<section id="education" class="alt"><div class="wrap">
+<h2>My education</h2>
+<p class="sub">From school to postgraduate study.</p>
+<ul class="tl">
+<li><b>MCA (Master of Computer Applications)</b><small>Final year · In progress</small></li>
+<li><b>BSc Computer Science</b><small>Jamal Mohamed College (Autonomous), Trichy · 2022–2025 · 80% (Semesters 1–4)</small></li>
+<li><b>HSC</b><small>Government Higher Secondary School, Erode · 2021–2022 · 71%</small></li>
+<li><b>SSLC</b><small>Government High School, Erode · 2019–2020 · 74.6%</small></li>
+</ul></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>My projects</h2>
+<p class="sub">Experience so far. Replace the sample projects below with your own work and links.</p>
+<div class="grid">
+<div class="card"><h3>UI &amp; UX design internship</h3><p>Completed a UI &amp; UX design internship at iLife Academy, Trichy, covering interface design and user experience.</p><span class="tag">UI design</span><span class="tag">UX</span></div>
+<div class="card"><h3>Personal profile website</h3><p>This responsive portfolio, built with HTML, CSS and JavaScript, with a working registration form.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+<div class="card"><h3>Your MCA project</h3><p>Add the title, your role and the outcome of your final-year project here.</p><span class="tag">Add tech stack</span></div>
+</div></div></section>
+
+<section id="account" class="alt"><div class="wrap split">
+<div>
+<h2>Login &amp; registration</h2>
+<p class="sub">Recruiters can register to receive my updates and portfolio changes. This demo form checks your input in the browser and does not store or send any data.</p>
+</div>
+<form id="f" novalidate>
+<div class="tabs" role="tablist"><button type="button" role="tab" id="tr" aria-selected="true">Register</button><button type="button" role="tab" id="tl" aria-selected="false">Login</button></div>
+<div id="nm"><label for="name">Name</label><input id="name" autocomplete="name"><p class="err" data-e="name"></p></div>
+<label for="email">Email</label><input id="email" type="email" autocomplete="email"><p class="err" data-e="email"></p>
+<label for="pw">Password</label><input id="pw" type="password" autocomplete="new-password"><p class="err" data-e="pw"></p>
+<div id="cf"><label for="cpw">Confirm password</label><input id="cpw" type="password" autocomplete="new-password"><p class="err" data-e="cpw"></p></div>
+<button class="btn" id="go" style="width:100%;margin-top:14px">Create account</button>
+<div id="msg" role="status"></div>
+</form>
+</div></section>
+
+<section id="contact"><div class="wrap split">
+<div>
+<h2>Contact me</h2>
+<p class="sub">I’m open to Software Developer opportunities and available for interviews. Get in touch and I’ll reply promptly.</p>
+<a class="btn" href="mailto:sharmilogu2005@gmail.com?subject=Opportunity%20for%20Software%20Developer">Email me</a>
+</div>
+<div class="contact">
+<a href="mailto:sharmilogu2005@gmail.com"><small>Email</small>sharmilogu2005@gmail.com</a>
+<a href="tel:+916374601517"><small>Phone</small>+91 63746 01517</a>
+<a href="#contact"><small>Location</small>Erode, Tamil Nadu, India</a>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Sharmila Devi L · Software Developer portfolio</footer>
+
+<script>
+var reg=true,$=function(i){return document.getElementById(i)};
+function mode(r){reg=r;$('tr').setAttribute('aria-selected',r);$('tl').setAttribute('aria-selected',!r);
+$('nm').style.display=$('cf').style.display=r?'':'none';$('go').textContent=r?'Create account':'Log in';
+$('pw').autocomplete=r?'new-password':'current-password';$('msg').innerHTML='';clr()}
+function clr(){document.querySelectorAll('.err').forEach(function(e){e.textContent=''})}
+$('tr').onclick=function(){mode(true)};$('tl').onclick=function(){mode(false)};
+$('f').onsubmit=function(ev){ev.preventDefault();clr();var bad=false;
+function e(k,t){document.querySelector('[data-e='+k+']').textContent=t;bad=true}
+var n=$('name').value.trim(),m=$('email').value.trim(),p=$('pw').value,c=$('cpw').value;
+if(reg&&n.length<2)e('name','Enter your full name.');
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m))e('email','Enter a valid email address.');
+if(p.length<8)e('pw','Use at least 8 characters.');
+if(reg&&p!==c)e('cpw','Passwords do not match.');
+if(bad){$('msg').innerHTML='';return}
+$('msg').innerHTML='<div class="ok">'+(reg?'Thanks '+n.replace(/</g,'')+', your registration details look good. (Demo only: nothing was saved.)':'Login details look valid. (Demo only.)')+'</div>';
+$('f').reset()};
+$('theme').onclick=function(){var d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;d.dataset.theme=dark?'light':'dark'};
+</script>
+</body>
+</html>
